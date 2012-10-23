@@ -8,3 +8,7 @@ bin.Calc ApplicationSpecification
 ## Uses permission
 * android.permission.VIBRATE
     * key vibration
+
+***
+
+[Wiki top](index)
