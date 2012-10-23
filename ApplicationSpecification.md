@@ -18,4 +18,4 @@ see: [README.md](https://github.com/mugifly/bin.calc/blob/master/README.md)
 
 ***
 
-[Wiki top](wiki)
+[Wiki top](../wiki)
