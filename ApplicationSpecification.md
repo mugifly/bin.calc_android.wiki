@@ -1,7 +1,7 @@
 bin.Calc Application specification
 
 # Android application
-* Application name: bin.Calc (bin point calc, bin calc)
+* Application name: bin.Calc  ('bin point calc' or 'bin calc')
 * Package name: info.ohgita.bincalc_android
 * MinSDK Version: 7
 * TargetSDK Version: 15
