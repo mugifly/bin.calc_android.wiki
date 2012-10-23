@@ -18,6 +18,7 @@ see: [README.md](https://github.com/mugifly/bin.calc/blob/master/README.md)
 
 ## License
 GPLv3. (C)Masanori Ohgita - 2012.
+
 see detail: [README.md](https://github.com/mugifly/bin.calc/blob/master/README.md)
 
 ***
