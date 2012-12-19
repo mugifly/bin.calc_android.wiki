@@ -24,3 +24,5 @@ https://github.com/mugifly/bin.calc/branches
 #### Tags
 https://github.com/mugifly/bin.calc/tags
 * **"\<version\>"** - released version tag (ex: "1.2")
+
+----
