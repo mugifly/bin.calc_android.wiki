@@ -1,6 +1,6 @@
 ## bin.Calc wiki
 Project page and source-code: https://github.com/mugifly/bin.calc
-
+----
 ### Development document
 
 * [ApplicationSpecification](wiki/ApplicationSpecification)
