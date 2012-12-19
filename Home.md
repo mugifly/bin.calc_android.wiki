@@ -1,15 +1,12 @@
-## bin.Calc wiki
+# bin.Calc wiki
 Project page and source-code: https://github.com/mugifly/bin.calc
 
-----
-
-### Development document
+## Development document
 
 * [ApplicationSpecification](wiki/ApplicationSpecification)
 
----
 
-### Repository model
+## Repository model
 Most referred to: http://keijinsonyaban.blogspot.jp/2010/10/successful-git-branching-model.html
 
 #### Branches
@@ -24,5 +21,3 @@ https://github.com/mugifly/bin.calc/branches
 #### Tags
 https://github.com/mugifly/bin.calc/tags
 * **"\<version\>"** - released version tag (ex: "1.2")
-
-----
