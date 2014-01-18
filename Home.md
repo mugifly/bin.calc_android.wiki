@@ -1,5 +1,10 @@
 # bin.Calc wiki
-Project page and source-code: https://github.com/mugifly/bin.calc
+Project page and source-code: https://github.com/mugifly/bin.calc_android
+
+## Get it
+
+You can download the latest released app on Google Play:
+ https://play.google.com/store/apps/details?id=info.ohgita.android.bincalc
 
 ## Help
 
