@@ -6,6 +6,8 @@ bin.Calc Application specification
 * MinSDK Version: 7
 * TargetSDK Version: 15
 
+(See: https://github.com/mugifly/bin.calc_android/blob/master/AndroidManifest.xml)
+
 ## UI Language
 * English
 * Japanese
