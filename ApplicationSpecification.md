@@ -2,7 +2,7 @@ bin.Calc Application specification
 
 # Android application
 * Application name: bin.Calc  ('bin point calc' or 'bin calc')
-* Package name: info.ohgita.bincalc_android
+* Package name: info.ohgita.android.bincalc
 * MinSDK Version: 7
 * TargetSDK Version: 15
 
@@ -18,9 +18,7 @@ bin.Calc Application specification
 see: [README.md](https://github.com/mugifly/bin.calc/blob/master/README.md)
 
 ## License
-GPLv3. (C)Masanori Ohgita - 2012.
-
-see detail: [README.md](https://github.com/mugifly/bin.calc/blob/master/README.md)
+see : [README.md](https://github.com/mugifly/bin.calc/blob/master/README.md)
 
 ***
 
