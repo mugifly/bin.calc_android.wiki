@@ -3,7 +3,7 @@ Project page and source-code: https://github.com/mugifly/bin.calc
 
 ## Help
 
-* [binCalc_Help](wiki/binCalc_Help)
+* [binCalc_Help](wiki/binCalc-help)
 * [ApplicationSpecification](wiki/ApplicationSpecification)
 
 ## Version
