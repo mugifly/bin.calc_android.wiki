@@ -1,4 +1,4 @@
 # Features
 
 ----
-[Wiki top](wiki)
+[Wiki top](../)
